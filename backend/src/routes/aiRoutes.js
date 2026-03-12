@@ -1,0 +1,1 @@
+const r = require('express').Router(); const { requireAuth } = require('../middleware/auth'); const c = require('../controllers/aiController'); r.use(requireAuth); r.post('/suggest', c.suggest); r.post('/generate-image', c.generateImage); module.exports = r;

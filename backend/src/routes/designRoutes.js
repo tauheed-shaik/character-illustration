@@ -1,0 +1,1 @@
+const r=require('express').Router();const {requireAuth}=require('../middleware/auth');const c=require('../controllers/designController');r.use(requireAuth);r.get('/',c.list);r.post('/',c.create);r.get('/:id',c.get);r.patch('/:id',c.update);r.delete('/:id',c.remove);module.exports=r;
